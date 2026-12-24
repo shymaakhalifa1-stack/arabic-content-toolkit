@@ -1,0 +1,18 @@
+{
+  "name": "arabic-content-toolkit",
+  "version": "0.5.0",
+  "description": "يساعد على كتابة المحتوى العربي وتحريره وتحويله بين المنصات بلغة سليمة وطبيعية. Writes, edits and repurposes Arabic content.",
+  "keywords": [
+    "arabic",
+    "writing",
+    "editing",
+    "content",
+    "social-media"
+  ],
+  "author": {
+    "name": "Shymaa Khalifa"
+  },
+  "license": "MIT",
+  "displayName": "أدوات المحتوى العربي",
+  "icon": ".claude-plugin/icon.png"
+}
